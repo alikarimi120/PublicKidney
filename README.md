@@ -20,9 +20,10 @@ The UT Kidney dataset was previously described as comprising 570 ultrasound imag
 - **Segmentation annotations:** Each record is paired with a PNG mask and a file of segmented points.
 - **Record index:** A CSV indexes the image and mask paths alongside patient codes.
 
-<img src="images/sample.png" alt="Kidney ultrasound dataset examples" width="600">
-
-*Example images from the UT Kidney dataset.*
+<p align="center">
+  <img src="images/sample.png" alt="Kidney ultrasound dataset examples" width="600"><br>
+  <em>Example images from the UT Kidney dataset.</em>
+</p>
 
 ## 📊 Dataset Statistics
 
