@@ -1,7 +1,7 @@
 
 # UT Kidney Dataset
 
-The UT Kidney dataset comprises 570 ultrasound images from 281 different patients. Each image in the dataset includes the following files:
+The UT Kidney dataset was previously described as comprising 570 ultrasound images from 281 patients. The local copy contains 594 image records. Each record includes the following files:
 
 - DICOM file: Original DICOM file for each ultrasound image.
 - Original PNG file: PNG format of the original ultrasound image.
@@ -12,10 +12,9 @@ The UT Kidney dataset comprises 570 ultrasound images from 281 different patient
 ## Dataset Details
 
 
-- Total images: 570
-- Total patients: 281
-- Gender : 
-- Age Range : 
+- Previously reported: 570 images from 281 patients
+- Local copy: 594 image records, each with a DICOM image, PNG image, PNG mask, and TXT file
+- The records CSV contains 396 distinct nonempty patient codes; their relationship to the previously reported patient count needs clarification.
 
 <br/>
 <p align="center">
@@ -28,45 +27,45 @@ The UT Kidney dataset comprises 570 ultrasound images from 281 different patient
 Below is a overview of the UT Kidney dataset.
 
 ```bash
-UT_kidney_dataset.zip
-    |
-    |── Images (directories of user_id names)
-    |     ├── 1 
-    |     |    |── 1.dcm
-    |     |    |── 1.png
-    |     |── 2
-    |     |    |── 2.dcm
-    |     |    |── 2.png
-    |     |
-    |     └── .....   
-    └── Masks (directories of user_id names)
-    |     ├── 1 
-    |     |    |── 1.png
-    |     |    |── 1.txt
-    |     |── 2
-    |     |    |── 2.png
-    |     |    |── 2.txt
-    |     |
-    |     └── .....                      
+public_kidney/
+├── public_kidney_records.csv
+├── images/
+│   ├── 1/1.dcm
+│   ├── 1/1.png
+│   └── ...
+└── masks/
+    ├── 1/1.png
+    ├── 1/1.txt
+    └── ...
 ```
 
-## How to download dataset
+The CSV indexes image and mask paths and patient codes. Numbered directories group each image record and its corresponding mask and segmentation points.
 
+## 📥 How to Access
 
-You can download the dataset from [here](https://forms.gle/8zH4yLn2GjM3ETpx5)
+To request access to the UT Kidney dataset, please complete the following form:
 
-## Contact us
+**🔗 [Access Request Form via Google Forms](https://forms.gle/8zH4yLn2GjM3ETpx5)**
 
-Feel free to contact us for any further information via below channels.
+## 📜 Usage Policy
 
-- Email: [*alikarimi120@gmail.com*](alikarimi120@gmail.com)
+By accessing the dataset, you agree to:
 
+✅ Use the dataset **solely for academic and non-commercial research purposes**
+
+✅ Properly **cite the related publication** in any resulting research outputs
+
+✅ **Not redistribute** the dataset to third parties without explicit permission
+
+✅ Comply with all **ethical standards and regulations** regarding medical data usage
+
+✅ Protect patient privacy and **not attempt to re-identify individuals**
 
 ## Citation
 
 If you use this dataset in your research, please cite the following paper:
 
-```
+```bibtex
 @article{UT,
   title={Title},
   author={Name},
@@ -74,13 +73,16 @@ If you use this dataset in your research, please cite the following paper:
   year={2021}
 }
 ```
+## Contact
 
+**Ali Karimi**
 
+School of Electrical and Computer Engineering, College of Engineering, University of Tehran, Tehran, Iran
+
+- 📧 **Email:** [aliiikarimi@ut.ac.ir](mailto:aliiikarimi@ut.ac.ir), [alikarimi120@gmail.com](mailto:alikarimi120@gmail.com)
+- 🐙 **GitHub:** [@alikarimi120](https://github.com/alikarimi120)
+- 💼 **LinkedIn:** [alikarimi120](https://www.linkedin.com/in/alikarimi120/)
 
 ## License
 
-
-
-
-
-
+Academic use is permitted. For commercial use, please contact us for permission.
