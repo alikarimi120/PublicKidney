@@ -50,7 +50,9 @@ The CSV indexes image and mask paths and patient codes. Numbered directories gro
 
 ## 💻 Code & Resources
 
-### 📥 How to Access
+See [Dataset Structure](#dataset-structure) for the available files and their organization.
+
+## 📥 How to Access
 
 To request access to the UT Kidney dataset, please complete the following form:
 
@@ -59,6 +61,8 @@ To request access to the UT Kidney dataset, please complete the following form:
 ## 🏥 Ethical Considerations
 
 Users must comply with applicable ethical standards and protect patient privacy when using the dataset.
+
+The study's ethics approval code has not yet been provided.
 
 ## 📜 Usage Policy
 
