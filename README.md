@@ -16,9 +16,11 @@ The UT Kidney dataset was previously described as comprising 570 ultrasound imag
 
 ## 🔬 Dataset Features
 
-Each numbered image record is paired with a segmentation mask and a file of segmented points.
+- **Paired formats:** Each numbered image record includes DICOM and PNG images.
+- **Segmentation annotations:** Each record is paired with a PNG mask and a file of segmented points.
+- **Record index:** A CSV indexes the image and mask paths alongside patient codes.
 
-![Kidney ultrasound dataset examples](images/sample.png)
+<img src="images/sample.png" alt="Kidney ultrasound dataset examples" width="600">
 
 *Example images from the UT Kidney dataset.*
 
@@ -29,9 +31,7 @@ Each numbered image record is paired with a segmentation mask and a file of segm
 - Local copy: 594 image records, each with a DICOM image, PNG image, PNG mask, and TXT file
 - The records CSV contains 396 distinct nonempty patient codes; their relationship to the previously reported patient count needs clarification.
 
-### Dataset Structure
-
-Below is a overview of the UT Kidney dataset.
+## 🗂️ Dataset Structure
 
 ```bash
 public_kidney/
@@ -46,11 +46,11 @@ public_kidney/
     └── ...
 ```
 
-The CSV indexes image and mask paths and patient codes. Numbered directories group each image record and its corresponding mask and segmentation points.
-
 ## 💻 Code & Resources
 
-See [Dataset Structure](#dataset-structure) for the available files and their organization.
+Sample codes, experimental results, and pre-trained models are described as available in this repository:
+
+**🔗 [PublicKidney repository](https://github.com/alikarimi120/PublicKidney)**
 
 ## 📥 How to Access
 
