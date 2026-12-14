@@ -61,9 +61,7 @@ To request access to the UT Kidney dataset, please complete the following form:
 
 ## 🏥 Ethical Considerations
 
-Users must comply with applicable ethical standards and protect patient privacy when using the dataset.
-
-The study's ethics approval code has not yet been provided.
+The study was approved by the Physical Education and Sport Sciences at the University of Tehran (approval code: **IR.UT.SPORT.REC.1402.127**). Participants provided written informed consent; images were assigned coded identifiers and shared with patient consent.
 
 ## 📜 Usage Policy
 
